@@ -1,0 +1,1 @@
+This is Javascript test script - Version 1
